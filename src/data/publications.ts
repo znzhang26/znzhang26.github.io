@@ -218,6 +218,7 @@ export const publications: Publication[] = [
       'SolderlessPCB: Reusing Electronic Components in PCB Prototyping through Detachable 3D Printed Housings',
     authors: ['Zeyu Yan', 'Jiasheng Li', 'Zining Zhang', 'Huaishu Peng'],
     award: 'Special Recognition for Sustainable Practices (Winner)',
+    awardHighlight: true,
     doi: '10.1145/3613904.3642765',
     book: 'Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems',
     media: 'solderless',
