@@ -1,0 +1,3760 @@
+{
+  "digest": "4a65d7485418c8965612a99495a635732ef11e2846bd64ecbf0f3a6bf62f4b61",
+  "pages": [
+    {
+      "file": "/media/cv/page-1.svg",
+      "width": 612.0,
+      "height": 792.0,
+      "lines": [
+        {
+          "x": 54.0,
+          "y": 66.97,
+          "size": 21.92,
+          "length": 134.84,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 54.0,
+          "y": 87.89,
+          "size": 10.96,
+          "length": 188.31,
+          "text": "Ph.D. Candidate in Computer Science"
+        },
+        {
+          "x": 54.0,
+          "y": 102.34,
+          "size": 9.71,
+          "length": 159.52,
+          "text": "University of Maryland, College Park"
+        },
+        {
+          "x": 481.76,
+          "y": 56.99,
+          "size": 8.72,
+          "length": 76.24,
+          "text": "znzhang@umd.edu"
+        },
+        {
+          "x": 481.76,
+          "y": 72.11,
+          "size": 8.72,
+          "length": 52.73,
+          "text": "znzhang.com"
+        },
+        {
+          "x": 481.76,
+          "y": 87.22,
+          "size": 8.72,
+          "length": 61.99,
+          "text": "Google Scholar"
+        },
+        {
+          "x": 481.76,
+          "y": 102.34,
+          "size": 8.72,
+          "length": 33.86,
+          "text": "LinkedIn"
+        },
+        {
+          "x": 54.0,
+          "y": 139.7,
+          "size": 11.96,
+          "length": 96.54,
+          "text": "Research Agenda"
+        },
+        {
+          "x": 54.0,
+          "y": 162.29,
+          "size": 9.46,
+          "length": 478.33,
+          "text": "My research focuses on developing a common representation for haptic experiences that enables sensations to"
+        },
+        {
+          "x": 54.0,
+          "y": 175.24,
+          "size": 9.46,
+          "length": 472.52,
+          "text": "be specified, composed, and rendered across devices. I combine novel actuation mechanisms, computational"
+        },
+        {
+          "x": 54.0,
+          "y": 188.19,
+          "size": 9.46,
+          "length": 477.18,
+          "text": "rendering, and insights from human perception to expand the expressive capabilities of haptic interfaces. I also"
+        },
+        {
+          "x": 54.0,
+          "y": 201.14,
+          "size": 9.46,
+          "length": 386.38,
+          "text": "investigate generative AI approaches to creating and authoring multisensory experiences."
+        },
+        {
+          "x": 54.0,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 49.95,
+          "text": "KEYWORDS"
+        },
+        {
+          "x": 108.3,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 117.56,
+          "text": "Human–Computer Interaction"
+        },
+        {
+          "x": 230.21,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 2.27,
+          "text": "·"
+        },
+        {
+          "x": 236.84,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 29.62,
+          "text": "Haptics"
+        },
+        {
+          "x": 270.82,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 2.27,
+          "text": "·"
+        },
+        {
+          "x": 277.44,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 73.54,
+          "text": "Human Perception"
+        },
+        {
+          "x": 355.33,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 2.27,
+          "text": "·"
+        },
+        {
+          "x": 361.96,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 82.07,
+          "text": "Interactive Hardware"
+        },
+        {
+          "x": 448.38,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 2.27,
+          "text": "·"
+        },
+        {
+          "x": 455.0,
+          "y": 217.68,
+          "size": 8.72,
+          "length": 53.45,
+          "text": "Virtual Reality"
+        },
+        {
+          "x": 54.0,
+          "y": 245.08,
+          "size": 11.96,
+          "length": 55.29,
+          "text": "Education"
+        },
+        {
+          "x": 54.0,
+          "y": 264.96,
+          "size": 9.46,
+          "length": 158.79,
+          "text": "University of Maryland, College Park"
+        },
+        {
+          "x": 460.26,
+          "y": 264.96,
+          "size": 9.46,
+          "length": 98.07,
+          "text": "College Park, MD, USA"
+        },
+        {
+          "x": 54.0,
+          "y": 277.91,
+          "size": 9.46,
+          "length": 115.27,
+          "text": "Ph.D. in Computer Science"
+        },
+        {
+          "x": 174.0,
+          "y": 277.91,
+          "size": 9.46,
+          "length": 2.1,
+          "text": "|"
+        },
+        {
+          "x": 180.83,
+          "y": 277.91,
+          "size": 9.46,
+          "length": 118.92,
+          "text": "Advisor: Prof. Huaishu Peng"
+        },
+        {
+          "x": 495.72,
+          "y": 277.91,
+          "size": 9.46,
+          "length": 62.28,
+          "text": "2022 – Present"
+        },
+        {
+          "x": 54.0,
+          "y": 297.33,
+          "size": 9.46,
+          "length": 97.54,
+          "text": "University of Michigan"
+        },
+        {
+          "x": 474.36,
+          "y": 297.33,
+          "size": 9.46,
+          "length": 83.97,
+          "text": "Ann Arbor, MI, USA"
+        },
+        {
+          "x": 54.0,
+          "y": 310.29,
+          "size": 9.46,
+          "length": 135.78,
+          "text": "M.S. in Mechanical Engineering"
+        },
+        {
+          "x": 505.57,
+          "y": 310.29,
+          "size": 9.46,
+          "length": 52.42,
+          "text": "2018 – 2019"
+        },
+        {
+          "x": 54.0,
+          "y": 329.71,
+          "size": 9.46,
+          "length": 82.03,
+          "text": "Beihang University"
+        },
+        {
+          "x": 497.9,
+          "y": 329.71,
+          "size": 9.46,
+          "length": 60.1,
+          "text": "Beijing, China"
+        },
+        {
+          "x": 54.0,
+          "y": 342.66,
+          "size": 9.46,
+          "length": 133.41,
+          "text": "B.S. in Mechanical Engineering"
+        },
+        {
+          "x": 505.57,
+          "y": 342.66,
+          "size": 9.46,
+          "length": 52.42,
+          "text": "2014 – 2018"
+        },
+        {
+          "x": 54.0,
+          "y": 370.06,
+          "size": 11.96,
+          "length": 195.01,
+          "text": "Research & Professional Experience"
+        },
+        {
+          "x": 54.0,
+          "y": 392.65,
+          "size": 9.46,
+          "length": 243.28,
+          "text": "Small Artifacts Lab (SMART Lab), University of Maryland"
+        },
+        {
+          "x": 460.26,
+          "y": 392.65,
+          "size": 9.46,
+          "length": 98.07,
+          "text": "College Park, MD, USA"
+        },
+        {
+          "x": 54.0,
+          "y": 405.6,
+          "size": 9.46,
+          "length": 122.57,
+          "text": "Graduate Research Assistant"
+        },
+        {
+          "x": 181.31,
+          "y": 405.6,
+          "size": 9.46,
+          "length": 2.1,
+          "text": "|"
+        },
+        {
+          "x": 188.14,
+          "y": 405.6,
+          "size": 9.46,
+          "length": 118.92,
+          "text": "Advisor: Prof. Huaishu Peng"
+        },
+        {
+          "x": 495.72,
+          "y": 405.6,
+          "size": 9.46,
+          "length": 62.28,
+          "text": "2022 – Present"
+        },
+        {
+          "x": 56.37,
+          "y": 420.05,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 420.05,
+          "size": 9.46,
+          "length": 481.64,
+          "text": "Investigate how spatial and temporal patterns of physical stimulation shape haptic perception through hardware"
+        },
+        {
+          "x": 65.46,
+          "y": 433.0,
+          "size": 9.46,
+          "length": 216.6,
+          "text": "characterization and psychophysical experiments ["
+        },
+        {
+          "x": 282.06,
+          "y": 433.0,
+          "size": 9.46,
+          "length": 17.99,
+          "text": "DS1"
+        },
+        {
+          "x": 300.05,
+          "y": 433.0,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 56.37,
+          "y": 447.45,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 447.45,
+          "size": 9.46,
+          "length": 432.11,
+          "text": "Led the design, implementation, and evaluation of JetUnit, a water-jet force feedback system for VR ["
+        },
+        {
+          "x": 497.57,
+          "y": 447.45,
+          "size": 9.46,
+          "length": 12.3,
+          "text": "C2"
+        },
+        {
+          "x": 509.87,
+          "y": 447.45,
+          "size": 9.46,
+          "length": 24.25,
+          "text": "], and"
+        },
+        {
+          "x": 65.19,
+          "y": 460.4,
+          "size": 9.46,
+          "length": 377.22,
+          "text": "TherMosaic, a method for accelerating perceived temperature changes at the fingertip ["
+        },
+        {
+          "x": 442.41,
+          "y": 460.4,
+          "size": 9.46,
+          "length": 12.3,
+          "text": "C6"
+        },
+        {
+          "x": 454.71,
+          "y": 460.4,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 56.37,
+          "y": 474.84,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 474.84,
+          "size": 9.46,
+          "length": 419.59,
+          "text": "Lead ongoing research on skin-stretch feedback and generative approaches to thermal feedback."
+        },
+        {
+          "x": 56.37,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 224.9,
+          "text": "Collaborate on accessible interfaces for blind users ["
+        },
+        {
+          "x": 290.35,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 12.3,
+          "text": "C3"
+        },
+        {
+          "x": 302.66,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 2.46,
+          "text": ","
+        },
+        {
+          "x": 305.12,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 14.67,
+          "text": " C5"
+        },
+        {
+          "x": 319.79,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 180.85,
+          "text": "] and sustainable electronics prototyping ["
+        },
+        {
+          "x": 500.64,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 12.3,
+          "text": "C1"
+        },
+        {
+          "x": 512.94,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 2.46,
+          "text": ","
+        },
+        {
+          "x": 515.4,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 14.67,
+          "text": " C4"
+        },
+        {
+          "x": 530.07,
+          "y": 489.29,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 54.0,
+          "y": 508.72,
+          "size": 9.46,
+          "length": 193.82,
+          "text": "Research and Development, General Motors"
+        },
+        {
+          "x": 487.68,
+          "y": 508.72,
+          "size": 9.46,
+          "length": 70.64,
+          "text": "Warren, MI, USA"
+        },
+        {
+          "x": 54.0,
+          "y": 521.67,
+          "size": 9.46,
+          "length": 80.62,
+          "text": "Research Engineer"
+        },
+        {
+          "x": 465.42,
+          "y": 521.67,
+          "size": 9.46,
+          "length": 92.58,
+          "text": "Dec 2020 – Aug 2022"
+        },
+        {
+          "x": 56.37,
+          "y": 536.11,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 536.11,
+          "size": 9.46,
+          "length": 468.85,
+          "text": "Developed machine learning models on high-performance computing systems to detect, isolate, and predict"
+        },
+        {
+          "x": 65.46,
+          "y": 549.07,
+          "size": 9.46,
+          "length": 221.24,
+          "text": "propulsion system faults from large-scale fleet data."
+        },
+        {
+          "x": 56.37,
+          "y": 563.51,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 563.51,
+          "size": 9.46,
+          "length": 485.97,
+          "text": "Developed and validated diagnostic and fault-tolerant control algorithms using hardware-in-the-loop and vehicle"
+        },
+        {
+          "x": 65.46,
+          "y": 576.46,
+          "size": 9.46,
+          "length": 288.97,
+          "text": "testing to support production calibration and design specifications."
+        },
+        {
+          "x": 56.37,
+          "y": 590.91,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 590.91,
+          "size": 9.46,
+          "length": 489.3,
+          "text": "Co-invented a patented method for estimating the internal resistance of high-voltage battery packs during vehicle"
+        },
+        {
+          "x": 65.46,
+          "y": 603.86,
+          "size": 9.46,
+          "length": 43.57,
+          "text": "charging ["
+        },
+        {
+          "x": 109.03,
+          "y": 603.86,
+          "size": 9.46,
+          "length": 10.98,
+          "text": "P2"
+        },
+        {
+          "x": 120.01,
+          "y": 603.86,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 54.0,
+          "y": 623.29,
+          "size": 9.46,
+          "length": 160.98,
+          "text": "ESTAR Group, University of Michigan"
+        },
+        {
+          "x": 474.36,
+          "y": 623.29,
+          "size": 9.46,
+          "length": 83.97,
+          "text": "Ann Arbor, MI, USA"
+        },
+        {
+          "x": 54.0,
+          "y": 636.24,
+          "size": 9.46,
+          "length": 134.51,
+          "text": "Engineer in Research Associate"
+        },
+        {
+          "x": 193.23,
+          "y": 636.24,
+          "size": 9.46,
+          "length": 2.1,
+          "text": "|"
+        },
+        {
+          "x": 200.07,
+          "y": 636.24,
+          "size": 9.46,
+          "length": 136.76,
+          "text": "Supervisor: Prof. K. Alex Shorter"
+        },
+        {
+          "x": 466.74,
+          "y": 636.24,
+          "size": 9.46,
+          "length": 91.53,
+          "text": "Feb 2020 – May 2021"
+        },
+        {
+          "x": 56.37,
+          "y": 650.68,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 650.68,
+          "size": 9.46,
+          "length": 481.79,
+          "text": "Co-developed and validated a video-based framework for analyzing how bottlenose dolphins move in response"
+        },
+        {
+          "x": 65.46,
+          "y": 663.64,
+          "size": 9.46,
+          "length": 109.02,
+          "text": "to environmental stimuli ["
+        },
+        {
+          "x": 174.48,
+          "y": 663.64,
+          "size": 9.46,
+          "length": 10.15,
+          "text": "J2"
+        },
+        {
+          "x": 184.62,
+          "y": 663.64,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 56.37,
+          "y": 678.08,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 678.08,
+          "size": 9.46,
+          "length": 242.08,
+          "text": "Designed mechanical components for dolphin research."
+        },
+        {
+          "x": 54.0,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 114.57,
+          "text": "Zining Zhang · Curriculum Vitae"
+        },
+        {
+          "x": 553.38,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 4.62,
+          "text": "1"
+        }
+      ],
+      "links": [
+        {
+          "href": "mailto:znzhang@umd.edu",
+          "label": "znzhang@umd.edu",
+          "x": 481.76,
+          "y": 48.27,
+          "w": 76.24,
+          "h": 11.91
+        },
+        {
+          "href": "https://znzhang.com",
+          "label": "znzhang.com",
+          "x": 481.76,
+          "y": 63.39,
+          "w": 52.73,
+          "h": 11.91
+        },
+        {
+          "href": "https://scholar.google.com/citations?user=n2ogYCYAAAAJ",
+          "label": "Google Scholar",
+          "x": 481.76,
+          "y": 78.5,
+          "w": 61.99,
+          "h": 11.91
+        },
+        {
+          "href": "https://www.linkedin.com/in/zining-zhang/",
+          "label": "LinkedIn",
+          "x": 481.76,
+          "y": 93.62,
+          "w": 33.85,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:DS1",
+          "label": "Go to DS1",
+          "x": 282.06,
+          "y": 423.54,
+          "w": 17.99,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C2",
+          "label": "Go to C2",
+          "x": 497.57,
+          "y": 437.98,
+          "w": 12.3,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C6",
+          "label": "Go to C6",
+          "x": 442.41,
+          "y": 450.93,
+          "w": 12.3,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C3",
+          "label": "Go to C3",
+          "x": 290.35,
+          "y": 479.83,
+          "w": 12.3,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C5",
+          "label": "Go to C5",
+          "x": 307.48,
+          "y": 479.83,
+          "w": 12.3,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C1",
+          "label": "Go to C1",
+          "x": 500.64,
+          "y": 479.83,
+          "w": 12.3,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C4",
+          "label": "Go to C4",
+          "x": 517.77,
+          "y": 479.83,
+          "w": 12.3,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:P2",
+          "label": "Go to P2",
+          "x": 109.03,
+          "y": 594.4,
+          "w": 10.98,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:J2",
+          "label": "Go to J2",
+          "x": 174.48,
+          "y": 654.17,
+          "w": 10.15,
+          "h": 12.93
+        }
+      ],
+      "anchors": [
+        {
+          "id": "cv-Doc-Start",
+          "y": 50.4
+        },
+        {
+          "id": "cv-page.1",
+          "y": 12.54
+        }
+      ]
+    },
+    {
+      "file": "/media/cv/page-2.svg",
+      "width": 612.0,
+      "height": 792.0,
+      "lines": [
+        {
+          "x": 54.0,
+          "y": 60.36,
+          "size": 9.46,
+          "length": 275.86,
+          "text": "Smart Materials & Structures Laboratory, University of Michigan"
+        },
+        {
+          "x": 474.36,
+          "y": 60.36,
+          "size": 9.46,
+          "length": 83.97,
+          "text": "Ann Arbor, MI, USA"
+        },
+        {
+          "x": 54.0,
+          "y": 73.31,
+          "size": 9.46,
+          "length": 122.57,
+          "text": "Graduate Research Assistant"
+        },
+        {
+          "x": 181.31,
+          "y": 73.31,
+          "size": 9.46,
+          "length": 2.1,
+          "text": "|"
+        },
+        {
+          "x": 188.14,
+          "y": 73.31,
+          "size": 9.46,
+          "length": 104.9,
+          "text": "Advisor: Prof. Diann Brei"
+        },
+        {
+          "x": 469.37,
+          "y": 73.31,
+          "size": 9.46,
+          "length": 88.63,
+          "text": "Jan 2019 – Feb 2020"
+        },
+        {
+          "x": 56.37,
+          "y": 87.76,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 87.76,
+          "size": 9.46,
+          "length": 432.44,
+          "text": "Investigated how a single inflatable control could support multiple functions on a vehicle dashboard."
+        },
+        {
+          "x": 56.37,
+          "y": 102.21,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 102.21,
+          "size": 9.46,
+          "length": 468.34,
+          "text": "Co-invented internally tensioned inflatable structures for deployable controls, resulting in a U.S. patent jointly"
+        },
+        {
+          "x": 65.46,
+          "y": 115.16,
+          "size": 9.46,
+          "length": 359.69,
+          "text": "assigned to the University of Michigan and GM Global Technology Operations LLC ["
+        },
+        {
+          "x": 425.15,
+          "y": 115.16,
+          "size": 9.46,
+          "length": 10.98,
+          "text": "P1"
+        },
+        {
+          "x": 436.12,
+          "y": 115.16,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 54.0,
+          "y": 134.58,
+          "size": 9.46,
+          "length": 82.03,
+          "text": "Beihang University"
+        },
+        {
+          "x": 497.9,
+          "y": 134.58,
+          "size": 9.46,
+          "length": 60.1,
+          "text": "Beijing, China"
+        },
+        {
+          "x": 54.0,
+          "y": 147.54,
+          "size": 9.46,
+          "length": 148.08,
+          "text": "Undergraduate Research Assistant"
+        },
+        {
+          "x": 505.57,
+          "y": 147.54,
+          "size": 9.46,
+          "length": 52.42,
+          "text": "2016 – 2018"
+        },
+        {
+          "x": 56.37,
+          "y": 161.98,
+          "size": 9.46,
+          "length": 4.73,
+          "text": "•"
+        },
+        {
+          "x": 65.46,
+          "y": 161.98,
+          "size": 9.46,
+          "length": 447.96,
+          "text": "Collected and analyzed experimental data to evaluate the mechanical performance of soft robotic finger"
+        },
+        {
+          "x": 65.46,
+          "y": 174.93,
+          "size": 9.46,
+          "length": 44.84,
+          "text": "actuators ["
+        },
+        {
+          "x": 110.3,
+          "y": 174.93,
+          "size": 9.46,
+          "length": 10.15,
+          "text": "J1"
+        },
+        {
+          "x": 120.45,
+          "y": 174.93,
+          "size": 9.46,
+          "length": 5.3,
+          "text": "]."
+        },
+        {
+          "x": 54.0,
+          "y": 202.33,
+          "size": 11.96,
+          "length": 66.22,
+          "text": "Publications"
+        },
+        {
+          "x": 53.46,
+          "y": 219.26,
+          "size": 6.1,
+          "length": 2.71,
+          "text": "*"
+        },
+        {
+          "x": 56.17,
+          "y": 219.26,
+          "size": 8.72,
+          "length": 143.29,
+          "text": " Co-first authors, equal contribution;"
+        },
+        {
+          "x": 203.82,
+          "y": 219.26,
+          "size": 6.1,
+          "length": 3.39,
+          "text": "†"
+        },
+        {
+          "x": 207.21,
+          "y": 219.26,
+          "size": 8.72,
+          "length": 141.92,
+          "text": " Co-last authors, equal contribution."
+        },
+        {
+          "x": 54.0,
+          "y": 244.03,
+          "size": 9.96,
+          "length": 149.37,
+          "text": "Refereed Full Conference Papers"
+        },
+        {
+          "x": 54.0,
+          "y": 258.56,
+          "size": 8.72,
+          "length": 16.85,
+          "text": "[C6]"
+        },
+        {
+          "x": 79.64,
+          "y": 258.56,
+          "size": 9.46,
+          "length": 433.45,
+          "text": "TherMosaic: Accelerating Perceived Thermal Transitions Through Spatiotemporal Thermal Feedback"
+        },
+        {
+          "x": 79.9,
+          "y": 272.51,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 272.51,
+          "size": 9.46,
+          "length": 306.05,
+          "text": ", Jiasheng Li, Myungin Lee, Zeyu Yan, Jin Ryong Kim, and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 285.06,
+          "size": 8.72,
+          "length": 63.54,
+          "text": "ACM UIST 2026"
+        },
+        {
+          "x": 143.13,
+          "y": 285.06,
+          "size": 8.72,
+          "length": 374.93,
+          "text": " · Proceedings of the 39th Annual ACM Symposium on User Interface Software and Technology"
+        },
+        {
+          "x": 522.41,
+          "y": 285.06,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 528.7,
+          "y": 285.06,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 300.49,
+          "size": 8.72,
+          "length": 16.85,
+          "text": "[C5]"
+        },
+        {
+          "x": 79.56,
+          "y": 300.49,
+          "size": 9.46,
+          "length": 449.27,
+          "text": "As Content and Layout Co-Evolve: TangibleSite for Scaffolding Blind People’s Webpage Design through"
+        },
+        {
+          "x": 79.9,
+          "y": 313.44,
+          "size": 9.46,
+          "length": 98.79,
+          "text": "Multimodal Interaction"
+        },
+        {
+          "x": 79.67,
+          "y": 327.39,
+          "size": 9.46,
+          "length": 48.25,
+          "text": "Jiasheng Li"
+        },
+        {
+          "x": 127.92,
+          "y": 323.37,
+          "size": 6.63,
+          "length": 2.94,
+          "text": "*"
+        },
+        {
+          "x": 131.36,
+          "y": 327.39,
+          "size": 9.46,
+          "length": 2.46,
+          "text": ","
+        },
+        {
+          "x": 133.82,
+          "y": 327.39,
+          "size": 9.46,
+          "length": 60.59,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 194.41,
+          "y": 323.37,
+          "size": 6.63,
+          "length": 2.94,
+          "text": "*"
+        },
+        {
+          "x": 197.85,
+          "y": 327.39,
+          "size": 9.46,
+          "length": 208.63,
+          "text": ", Zeyu Yan, Matthew Wong, Arnav Mittal, Ge Gao"
+        },
+        {
+          "x": 406.47,
+          "y": 323.37,
+          "size": 6.63,
+          "length": 3.68,
+          "text": "†"
+        },
+        {
+          "x": 410.66,
+          "y": 327.39,
+          "size": 9.46,
+          "length": 82.79,
+          "text": ", and Huaishu Peng"
+        },
+        {
+          "x": 493.43,
+          "y": 323.37,
+          "size": 6.63,
+          "length": 3.68,
+          "text": "†"
+        },
+        {
+          "x": 79.59,
+          "y": 339.94,
+          "size": 8.72,
+          "length": 60.08,
+          "text": "ACM CHI 2026"
+        },
+        {
+          "x": 139.67,
+          "y": 339.94,
+          "size": 8.72,
+          "length": 334.85,
+          "text": " · Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems"
+        },
+        {
+          "x": 478.87,
+          "y": 339.94,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 485.16,
+          "y": 339.94,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 355.37,
+          "size": 8.72,
+          "length": 16.85,
+          "text": "[C4]"
+        },
+        {
+          "x": 79.9,
+          "y": 355.37,
+          "size": 9.46,
+          "length": 353.84,
+          "text": "PCB Renewal: Iterative Reuse of PCB Substrates for Sustainable Electronic Making"
+        },
+        {
+          "x": 79.9,
+          "y": 369.31,
+          "size": 9.46,
+          "length": 155.75,
+          "text": "Zeyu Yan, Advait Vartak, Jiasheng Li,"
+        },
+        {
+          "x": 235.65,
+          "y": 369.31,
+          "size": 9.46,
+          "length": 60.59,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 296.24,
+          "y": 369.31,
+          "size": 9.46,
+          "length": 82.78,
+          "text": ", and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 381.87,
+          "size": 8.72,
+          "length": 60.08,
+          "text": "ACM CHI 2025"
+        },
+        {
+          "x": 139.67,
+          "y": 381.87,
+          "size": 8.72,
+          "length": 334.85,
+          "text": " · Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems"
+        },
+        {
+          "x": 478.87,
+          "y": 381.87,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 485.16,
+          "y": 381.87,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 94.29,
+          "y": 394.42,
+          "size": 8.72,
+          "length": 123.06,
+          "text": "Best Paper Honorable Mention"
+        },
+        {
+          "x": 54.0,
+          "y": 409.76,
+          "size": 8.72,
+          "length": 16.85,
+          "text": "[C3]"
+        },
+        {
+          "x": 79.9,
+          "y": 409.76,
+          "size": 9.46,
+          "length": 476.1,
+          "text": "Comparing Vibrotactile and Skin-Stretch Haptic Feedback for Conveying Spatial Information of Virtual Objects"
+        },
+        {
+          "x": 79.9,
+          "y": 422.71,
+          "size": 9.46,
+          "length": 74.37,
+          "text": "to Blind VR Users"
+        },
+        {
+          "x": 79.67,
+          "y": 436.66,
+          "size": 9.46,
+          "length": 50.71,
+          "text": "Jiasheng Li,"
+        },
+        {
+          "x": 130.38,
+          "y": 436.66,
+          "size": 9.46,
+          "length": 60.59,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 190.97,
+          "y": 436.66,
+          "size": 9.46,
+          "length": 187.57,
+          "text": ", Zeyu Yan, Yuhang Zhao, and Huaishu Peng"
+        },
+        {
+          "x": 79.9,
+          "y": 449.21,
+          "size": 8.72,
+          "length": 54.13,
+          "text": "IEEE VR 2025"
+        },
+        {
+          "x": 134.04,
+          "y": 449.21,
+          "size": 8.72,
+          "length": 256.14,
+          "text": " · 2025 IEEE Conference on Virtual Reality and 3D User Interfaces"
+        },
+        {
+          "x": 394.54,
+          "y": 449.21,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 400.83,
+          "y": 449.21,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 464.52,
+          "size": 8.72,
+          "length": 16.85,
+          "text": "[C2]"
+        },
+        {
+          "x": 79.67,
+          "y": 464.52,
+          "size": 9.46,
+          "length": 335.65,
+          "text": "JetUnit: Rendering Diverse Force Feedback in Virtual Reality Using Water Jets"
+        },
+        {
+          "x": 79.9,
+          "y": 478.47,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 478.47,
+          "size": 9.46,
+          "length": 234.89,
+          "text": ", Jiasheng Li, Zeyu Yan, Jun Nishida, and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 491.02,
+          "size": 8.72,
+          "length": 63.54,
+          "text": "ACM UIST 2024"
+        },
+        {
+          "x": 143.13,
+          "y": 491.02,
+          "size": 8.72,
+          "length": 374.93,
+          "text": " · Proceedings of the 37th Annual ACM Symposium on User Interface Software and Technology"
+        },
+        {
+          "x": 522.41,
+          "y": 491.02,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 528.7,
+          "y": 491.02,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 506.33,
+          "size": 8.72,
+          "length": 16.85,
+          "text": "[C1]"
+        },
+        {
+          "x": 79.9,
+          "y": 506.33,
+          "size": 9.46,
+          "length": 472.71,
+          "text": "SolderlessPCB: Reusing Electronic Components in PCB Prototyping through Detachable 3D Printed Housings"
+        },
+        {
+          "x": 79.9,
+          "y": 520.28,
+          "size": 9.46,
+          "length": 94.13,
+          "text": "Zeyu Yan, Jiasheng Li,"
+        },
+        {
+          "x": 174.04,
+          "y": 520.28,
+          "size": 9.46,
+          "length": 60.59,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 234.63,
+          "y": 520.28,
+          "size": 9.46,
+          "length": 82.78,
+          "text": ", and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 532.83,
+          "size": 8.72,
+          "length": 60.08,
+          "text": "ACM CHI 2024"
+        },
+        {
+          "x": 139.67,
+          "y": 532.83,
+          "size": 8.72,
+          "length": 334.85,
+          "text": " · Proceedings of the 2024 CHI Conference on Human Factors in Computing Systems"
+        },
+        {
+          "x": 478.87,
+          "y": 532.83,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 485.16,
+          "y": 532.83,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 94.29,
+          "y": 545.39,
+          "size": 8.72,
+          "length": 215.51,
+          "text": "Special Recognition for Sustainable Practices (Winner)"
+        },
+        {
+          "x": 54.0,
+          "y": 567.09,
+          "size": 9.96,
+          "length": 114.94,
+          "text": "Refereed Journal Articles"
+        },
+        {
+          "x": 54.0,
+          "y": 579.52,
+          "size": 8.72,
+          "length": 14.74,
+          "text": "[J2]"
+        },
+        {
+          "x": 79.9,
+          "y": 579.52,
+          "size": 9.46,
+          "length": 347.86,
+          "text": "Investigation of Environmentally Dependent Movement of Bottlenose Dolphins ("
+        },
+        {
+          "x": 427.76,
+          "y": 579.52,
+          "size": 9.46,
+          "length": 77.61,
+          "text": "Tursiops truncatus"
+        },
+        {
+          "x": 505.36,
+          "y": 579.52,
+          "size": 9.46,
+          "length": 2.98,
+          "text": ")"
+        },
+        {
+          "x": 79.9,
+          "y": 593.46,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 593.46,
+          "size": 9.46,
+          "length": 393.97,
+          "text": ", Ding Zhang, Joaquin Gabaldon, Kari Goodbar, Nicole West, Kira Barton, and Kenneth Alex"
+        },
+        {
+          "x": 79.9,
+          "y": 606.41,
+          "size": 9.46,
+          "length": 31.75,
+          "text": "Shorter"
+        },
+        {
+          "x": 79.68,
+          "y": 618.97,
+          "size": 8.72,
+          "length": 94.63,
+          "text": "J. Zool. Bot. Gard. 2021"
+        },
+        {
+          "x": 174.31,
+          "y": 618.97,
+          "size": 8.72,
+          "length": 241.09,
+          "text": " · Journal of Zoological and Botanical Gardens, 2(3), 335–348"
+        },
+        {
+          "x": 419.76,
+          "y": 618.97,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 426.05,
+          "y": 618.97,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 634.39,
+          "size": 8.72,
+          "length": 14.74,
+          "text": "[J1]"
+        },
+        {
+          "x": 79.9,
+          "y": 634.39,
+          "size": 9.46,
+          "length": 317.76,
+          "text": "Configuration Synthesis and Performance Analysis of Finger Soft Actuator"
+        },
+        {
+          "x": 79.9,
+          "y": 648.34,
+          "size": 9.46,
+          "length": 151.37,
+          "text": "Ziqiang Zhang, Hanlong Chen, and"
+        },
+        {
+          "x": 231.27,
+          "y": 648.34,
+          "size": 9.46,
+          "length": 60.59,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 79.59,
+          "y": 660.89,
+          "size": 8.72,
+          "length": 115.31,
+          "text": "Appl. Bionics Biomech. 2018"
+        },
+        {
+          "x": 194.9,
+          "y": 660.89,
+          "size": 8.72,
+          "length": 252.88,
+          "text": " · Applied Bionics and Biomechanics, vol. 2018, Article 4264560"
+        },
+        {
+          "x": 452.14,
+          "y": 660.89,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 458.43,
+          "y": 660.89,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 114.57,
+          "text": "Zining Zhang · Curriculum Vitae"
+        },
+        {
+          "x": 553.38,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 4.62,
+          "text": "2"
+        }
+      ],
+      "links": [
+        {
+          "href": "#cv-pub:P1",
+          "label": "Go to P1",
+          "x": 425.15,
+          "y": 105.69,
+          "w": 10.98,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:J1",
+          "label": "Go to J1",
+          "x": 110.3,
+          "y": 165.47,
+          "w": 10.15,
+          "h": 12.93
+        },
+        {
+          "href": "https://doi.org/10.1145/3830398.3830489",
+          "label": "DOI",
+          "x": 528.71,
+          "y": 276.34,
+          "w": 16.27,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3772318.3791895",
+          "label": "DOI",
+          "x": 485.16,
+          "y": 331.22,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3706598.3714276",
+          "label": "DOI",
+          "x": 485.16,
+          "y": 373.15,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1109/VR59515.2025.00091",
+          "label": "DOI",
+          "x": 400.83,
+          "y": 440.49,
+          "w": 16.27,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3654777.3676440",
+          "label": "DOI",
+          "x": 528.71,
+          "y": 482.3,
+          "w": 16.27,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3613904.3642765",
+          "label": "DOI",
+          "x": 485.16,
+          "y": 524.12,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.3390/jzbg2030023",
+          "label": "DOI",
+          "x": 426.05,
+          "y": 610.25,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1155/2018/4264560",
+          "label": "DOI",
+          "x": 458.43,
+          "y": 652.18,
+          "w": 16.27,
+          "h": 11.91
+        }
+      ],
+      "anchors": [
+        {
+          "id": "cv-page.2",
+          "y": 12.54
+        },
+        {
+          "id": "cv-pub:C1",
+          "y": 506.33
+        },
+        {
+          "id": "cv-pub:C2",
+          "y": 464.52
+        },
+        {
+          "id": "cv-pub:C3",
+          "y": 409.76
+        },
+        {
+          "id": "cv-pub:C4",
+          "y": 355.37
+        },
+        {
+          "id": "cv-pub:C5",
+          "y": 300.49
+        },
+        {
+          "id": "cv-pub:C6",
+          "y": 258.56
+        },
+        {
+          "id": "cv-pub:J1",
+          "y": 634.39
+        },
+        {
+          "id": "cv-pub:J2",
+          "y": 579.52
+        }
+      ]
+    },
+    {
+      "file": "/media/cv/page-3.svg",
+      "width": 612.0,
+      "height": 792.0,
+      "lines": [
+        {
+          "x": 54.0,
+          "y": 60.36,
+          "size": 9.96,
+          "length": 128.66,
+          "text": "Doctoral Symposium Papers"
+        },
+        {
+          "x": 54.0,
+          "y": 74.89,
+          "size": 8.72,
+          "length": 22.27,
+          "text": "[DS1]"
+        },
+        {
+          "x": 79.64,
+          "y": 74.89,
+          "size": 9.46,
+          "length": 424.6,
+          "text": "Toward a Haptic Codec: Composing Perceptual Mechanisms Into a Programmable Haptic Medium"
+        },
+        {
+          "x": 79.9,
+          "y": 88.84,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 88.84,
+          "size": 8.72,
+          "length": 59.6,
+          "text": " (single author)"
+        },
+        {
+          "x": 79.59,
+          "y": 101.39,
+          "size": 8.72,
+          "length": 149.14,
+          "text": "ACM UIST 2026 Doctoral Symposium"
+        },
+        {
+          "x": 228.73,
+          "y": 101.39,
+          "size": 8.72,
+          "length": 305.54,
+          "text": " · Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface"
+        },
+        {
+          "x": 79.9,
+          "y": 112.95,
+          "size": 8.72,
+          "length": 100.48,
+          "text": "Software and Technology"
+        },
+        {
+          "x": 184.73,
+          "y": 112.95,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 191.02,
+          "y": 112.95,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 53.51,
+          "y": 134.61,
+          "size": 9.96,
+          "length": 93.69,
+          "text": "Workshop Proposals"
+        },
+        {
+          "x": 54.0,
+          "y": 149.26,
+          "size": 8.72,
+          "length": 19.29,
+          "text": "[W2]"
+        },
+        {
+          "x": 79.9,
+          "y": 149.26,
+          "size": 9.46,
+          "length": 457.08,
+          "text": "Generating Sensations: Representations, Data, and Evaluation for Generative AI in Multisensory Interfaces"
+        },
+        {
+          "x": 79.9,
+          "y": 163.2,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 163.2,
+          "size": 9.46,
+          "length": 389.61,
+          "text": ", Daniel Honrales, Jas Brooks, Jin Ryong Kim, Kening Zhu, Oliver Schneider, Hasti Seifi, and"
+        },
+        {
+          "x": 79.9,
+          "y": 176.15,
+          "size": 9.46,
+          "length": 59.0,
+          "text": "Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 188.71,
+          "size": 8.72,
+          "length": 140.37,
+          "text": "ACM CHI 2027 Workshop Proposal"
+        },
+        {
+          "x": 219.96,
+          "y": 188.71,
+          "size": 8.72,
+          "length": 88.43,
+          "text": " · Accepted, to appear"
+        },
+        {
+          "x": 54.0,
+          "y": 204.04,
+          "size": 8.72,
+          "length": 19.29,
+          "text": "[W1]"
+        },
+        {
+          "x": 79.9,
+          "y": 204.04,
+          "size": 9.46,
+          "length": 329.39,
+          "text": "Haptics Beyond Vibration: Generative AI to Advance Multisensory Interfaces"
+        },
+        {
+          "x": 79.9,
+          "y": 217.99,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 217.99,
+          "size": 9.46,
+          "length": 327.41,
+          "text": ", Daniel Honrales, Jas Brooks, Jin Ryong Kim, Kening Zhu, and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 230.55,
+          "size": 8.72,
+          "length": 143.84,
+          "text": "ACM UIST 2026 Workshop Proposal"
+        },
+        {
+          "x": 223.42,
+          "y": 230.55,
+          "size": 8.72,
+          "length": 305.54,
+          "text": " · Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface"
+        },
+        {
+          "x": 79.9,
+          "y": 242.1,
+          "size": 8.72,
+          "length": 100.48,
+          "text": "Software and Technology"
+        },
+        {
+          "x": 184.73,
+          "y": 242.1,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 191.02,
+          "y": 242.1,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 211.66,
+          "y": 242.1,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 217.95,
+          "y": 242.1,
+          "size": 8.72,
+          "length": 75.52,
+          "text": "Workshop Website"
+        },
+        {
+          "x": 54.0,
+          "y": 263.29,
+          "size": 9.96,
+          "length": 72.65,
+          "text": "Demonstrations"
+        },
+        {
+          "x": 54.0,
+          "y": 275.67,
+          "size": 8.72,
+          "length": 17.31,
+          "text": "[D2]"
+        },
+        {
+          "x": 79.9,
+          "y": 275.67,
+          "size": 9.46,
+          "length": 466.73,
+          "text": "Demonstration of TherMosaic: Accelerating Perceived Thermal Transitions Through Spatiotemporal Thermal"
+        },
+        {
+          "x": 79.9,
+          "y": 288.62,
+          "size": 9.46,
+          "length": 42.59,
+          "text": "Feedback"
+        },
+        {
+          "x": 79.9,
+          "y": 302.57,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 302.57,
+          "size": 9.46,
+          "length": 306.05,
+          "text": ", Jiasheng Li, Myungin Lee, Zeyu Yan, Jin Ryong Kim, and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 315.12,
+          "size": 8.72,
+          "length": 90.4,
+          "text": "ACM UIST 2026 Demo"
+        },
+        {
+          "x": 169.99,
+          "y": 315.12,
+          "size": 8.72,
+          "length": 359.78,
+          "text": " · Adjunct Proceedings of the 39th Annual ACM Symposium on User Interface Software and"
+        },
+        {
+          "x": 79.65,
+          "y": 326.68,
+          "size": 8.72,
+          "length": 46.25,
+          "text": "Technology"
+        },
+        {
+          "x": 130.24,
+          "y": 326.68,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 136.54,
+          "y": 326.68,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 342.1,
+          "size": 8.72,
+          "length": 17.31,
+          "text": "[D1]"
+        },
+        {
+          "x": 79.9,
+          "y": 342.1,
+          "size": 9.46,
+          "length": 413.89,
+          "text": "Demonstration of JetUnit: Rendering Diverse Force Feedback in Virtual Reality Using Water Jets"
+        },
+        {
+          "x": 79.9,
+          "y": 356.05,
+          "size": 9.46,
+          "length": 58.23,
+          "text": "Zining Zhang"
+        },
+        {
+          "x": 138.13,
+          "y": 356.05,
+          "size": 9.46,
+          "length": 234.89,
+          "text": ", Jiasheng Li, Zeyu Yan, Jun Nishida, and Huaishu Peng"
+        },
+        {
+          "x": 79.59,
+          "y": 368.61,
+          "size": 8.72,
+          "length": 90.4,
+          "text": "ACM UIST 2024 Demo"
+        },
+        {
+          "x": 169.99,
+          "y": 368.61,
+          "size": 8.72,
+          "length": 359.78,
+          "text": " · Adjunct Proceedings of the 37th Annual ACM Symposium on User Interface Software and"
+        },
+        {
+          "x": 79.65,
+          "y": 380.16,
+          "size": 8.72,
+          "length": 46.25,
+          "text": "Technology"
+        },
+        {
+          "x": 130.24,
+          "y": 380.16,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 136.54,
+          "y": 380.16,
+          "size": 8.72,
+          "length": 16.28,
+          "text": "DOI"
+        },
+        {
+          "x": 54.0,
+          "y": 404.75,
+          "size": 11.96,
+          "length": 39.8,
+          "text": "Patents"
+        },
+        {
+          "x": 54.0,
+          "y": 424.63,
+          "size": 8.72,
+          "length": 15.87,
+          "text": "[P2]"
+        },
+        {
+          "x": 79.9,
+          "y": 424.63,
+          "size": 9.46,
+          "length": 380.11,
+          "text": "Resistance Estimation of High Voltage Battery Packs During Vehicle Charging Operation"
+        },
+        {
+          "x": 79.9,
+          "y": 438.58,
+          "size": 9.46,
+          "length": 208.76,
+          "text": "Chaitanya Sankavaram, Garrett Michael Seeman,"
+        },
+        {
+          "x": 288.66,
+          "y": 438.58,
+          "size": 9.46,
+          "length": 60.58,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 349.25,
+          "y": 438.58,
+          "size": 9.46,
+          "length": 78.11,
+          "text": ", and Calvin Wang"
+        },
+        {
+          "x": 79.9,
+          "y": 451.13,
+          "size": 8.72,
+          "length": 120.37,
+          "text": "U.S. Patent No. 11,762,028 B2"
+        },
+        {
+          "x": 200.27,
+          "y": 451.13,
+          "size": 8.72,
+          "length": 357.51,
+          "text": " · Granted September 19, 2023; filed February 11, 2022. Assignee: GM Global Technology"
+        },
+        {
+          "x": 79.9,
+          "y": 462.69,
+          "size": 8.72,
+          "length": 61.83,
+          "text": "Operations LLC"
+        },
+        {
+          "x": 146.08,
+          "y": 462.69,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 152.38,
+          "y": 462.69,
+          "size": 8.72,
+          "length": 24.68,
+          "text": "Patent"
+        },
+        {
+          "x": 54.0,
+          "y": 478.11,
+          "size": 8.72,
+          "length": 15.87,
+          "text": "[P1]"
+        },
+        {
+          "x": 79.9,
+          "y": 478.11,
+          "size": 9.46,
+          "length": 176.49,
+          "text": "Internally Tensioned Inflatable Structures"
+        },
+        {
+          "x": 79.44,
+          "y": 492.06,
+          "size": 9.46,
+          "length": 405.64,
+          "text": "Wonhee M. Kim, Paul W. Alexander, Jonathan E. Luntz, Diann Brei, Noah Luntzlara, Yun Ju Kim,"
+        },
+        {
+          "x": 485.08,
+          "y": 492.06,
+          "size": 9.46,
+          "length": 60.58,
+          "text": " Zining Zhang"
+        },
+        {
+          "x": 545.67,
+          "y": 492.06,
+          "size": 9.46,
+          "length": 2.46,
+          "text": ","
+        },
+        {
+          "x": 79.9,
+          "y": 505.01,
+          "size": 9.46,
+          "length": 198.2,
+          "text": "Laura Alejandra Giner Munoz, and Koray Benli"
+        },
+        {
+          "x": 79.9,
+          "y": 517.57,
+          "size": 8.72,
+          "length": 120.37,
+          "text": "U.S. Patent No. 11,084,541 B2"
+        },
+        {
+          "x": 200.27,
+          "y": 517.57,
+          "size": 8.72,
+          "length": 353.15,
+          "text": " · Granted August 10, 2021; filed September 10, 2019. Assignees: University of Michigan;"
+        },
+        {
+          "x": 79.9,
+          "y": 529.12,
+          "size": 8.72,
+          "length": 155.84,
+          "text": "GM Global Technology Operations LLC"
+        },
+        {
+          "x": 240.09,
+          "y": 529.12,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 246.39,
+          "y": 529.12,
+          "size": 8.72,
+          "length": 24.69,
+          "text": "Patent"
+        },
+        {
+          "x": 54.0,
+          "y": 554.29,
+          "size": 11.96,
+          "length": 165.88,
+          "text": "Honors, Awards & Fellowships"
+        },
+        {
+          "x": 54.0,
+          "y": 576.77,
+          "size": 9.46,
+          "length": 132.52,
+          "text": "Best Paper Honorable Mention"
+        },
+        {
+          "x": 186.52,
+          "y": 576.77,
+          "size": 8.72,
+          "length": 68.22,
+          "text": " · ACM CHI 2025,"
+        },
+        {
+          "x": 254.74,
+          "y": 576.77,
+          "size": 8.72,
+          "length": 54.36,
+          "text": " PCB Renewal"
+        },
+        {
+          "x": 309.1,
+          "y": 576.77,
+          "size": 8.72,
+          "length": 4.79,
+          "text": " ["
+        },
+        {
+          "x": 313.89,
+          "y": 576.77,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C4"
+        },
+        {
+          "x": 325.22,
+          "y": 576.77,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 536.04,
+          "y": 576.77,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2025"
+        },
+        {
+          "x": 54.0,
+          "y": 592.21,
+          "size": 9.46,
+          "length": 205.25,
+          "text": "Graduate Student Summer Research Fellowship"
+        },
+        {
+          "x": 259.25,
+          "y": 592.21,
+          "size": 8.72,
+          "length": 129.95,
+          "text": " · University of Maryland ($5,000)"
+        },
+        {
+          "x": 536.04,
+          "y": 592.21,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2025"
+        },
+        {
+          "x": 54.0,
+          "y": 607.65,
+          "size": 9.46,
+          "length": 231.82,
+          "text": "Special Recognition for Sustainable Practices (Winner)"
+        },
+        {
+          "x": 285.82,
+          "y": 607.65,
+          "size": 8.72,
+          "length": 68.22,
+          "text": " · ACM CHI 2024,"
+        },
+        {
+          "x": 354.05,
+          "y": 607.65,
+          "size": 8.72,
+          "length": 59.49,
+          "text": " SolderlessPCB"
+        },
+        {
+          "x": 413.53,
+          "y": 607.65,
+          "size": 8.72,
+          "length": 4.79,
+          "text": " ["
+        },
+        {
+          "x": 418.33,
+          "y": 607.65,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C1"
+        },
+        {
+          "x": 429.66,
+          "y": 607.65,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 536.32,
+          "y": 607.65,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2024"
+        },
+        {
+          "x": 53.76,
+          "y": 623.09,
+          "size": 9.46,
+          "length": 140.6,
+          "text": "Jacob K. Goldhaber Travel Grant"
+        },
+        {
+          "x": 194.36,
+          "y": 623.09,
+          "size": 8.72,
+          "length": 94.98,
+          "text": " · University of Maryland"
+        },
+        {
+          "x": 536.32,
+          "y": 623.09,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2024"
+        },
+        {
+          "x": 54.0,
+          "y": 638.53,
+          "size": 9.46,
+          "length": 77.29,
+          "text": "Dean’s Fellowship"
+        },
+        {
+          "x": 131.29,
+          "y": 638.53,
+          "size": 8.72,
+          "length": 129.95,
+          "text": " · University of Maryland ($1,250)"
+        },
+        {
+          "x": 536.04,
+          "y": 638.53,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2022"
+        },
+        {
+          "x": 54.0,
+          "y": 653.97,
+          "size": 9.46,
+          "length": 142.94,
+          "text": "Outstanding Student Scholarship"
+        },
+        {
+          "x": 196.94,
+          "y": 653.97,
+          "size": 8.72,
+          "length": 116.27,
+          "text": " · Baosteel Co., Ltd. (¥10,000)"
+        },
+        {
+          "x": 536.32,
+          "y": 653.97,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2017"
+        },
+        {
+          "x": 54.0,
+          "y": 669.42,
+          "size": 9.46,
+          "length": 116.61,
+          "text": "Learning Excellence Award"
+        },
+        {
+          "x": 170.61,
+          "y": 669.42,
+          "size": 8.72,
+          "length": 80.7,
+          "text": " · Beihang University"
+        },
+        {
+          "x": 509.53,
+          "y": 669.42,
+          "size": 9.46,
+          "length": 48.74,
+          "text": "2016, 2017"
+        },
+        {
+          "x": 54.0,
+          "y": 684.86,
+          "size": 9.46,
+          "length": 103.05,
+          "text": "Exceptional Scholarship"
+        },
+        {
+          "x": 157.05,
+          "y": 684.86,
+          "size": 8.72,
+          "length": 199.32,
+          "text": " · JJWorld Network Technology Co., Ltd. (¥10,000)"
+        },
+        {
+          "x": 536.04,
+          "y": 684.86,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2016"
+        },
+        {
+          "x": 54.0,
+          "y": 700.3,
+          "size": 9.46,
+          "length": 88.96,
+          "text": "National Scholarship"
+        },
+        {
+          "x": 142.96,
+          "y": 700.3,
+          "size": 8.72,
+          "length": 152.75,
+          "text": " · Ministry of Education, China (¥8,000)"
+        },
+        {
+          "x": 536.04,
+          "y": 700.3,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2015"
+        },
+        {
+          "x": 54.0,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 114.57,
+          "text": "Zining Zhang · Curriculum Vitae"
+        },
+        {
+          "x": 553.38,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 4.62,
+          "text": "3"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://doi.org/10.1145/3830397.3841710",
+          "label": "DOI",
+          "x": 191.02,
+          "y": 104.23,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3830397.3842700",
+          "label": "DOI",
+          "x": 191.02,
+          "y": 233.39,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://haptics-beyond-vibration.github.io/",
+          "label": "Workshop Website",
+          "x": 217.95,
+          "y": 233.39,
+          "w": 75.51,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3830397.3842471",
+          "label": "DOI",
+          "x": 136.54,
+          "y": 317.96,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://doi.org/10.1145/3672539.3686742",
+          "label": "DOI",
+          "x": 136.54,
+          "y": 371.44,
+          "w": 16.28,
+          "h": 11.91
+        },
+        {
+          "href": "https://patents.google.com/patent/US11762028B2/en",
+          "label": "Patent",
+          "x": 152.38,
+          "y": 453.97,
+          "w": 24.68,
+          "h": 11.91
+        },
+        {
+          "href": "https://patents.google.com/patent/US11084541B2",
+          "label": "Patent",
+          "x": 246.39,
+          "y": 520.41,
+          "w": 24.68,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:C4",
+          "label": "Go to C4",
+          "x": 313.89,
+          "y": 568.05,
+          "w": 11.33,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:C1",
+          "label": "Go to C1",
+          "x": 418.33,
+          "y": 598.93,
+          "w": 11.33,
+          "h": 11.91
+        }
+      ],
+      "anchors": [
+        {
+          "id": "cv-page.3",
+          "y": 12.54
+        },
+        {
+          "id": "cv-pub:D1",
+          "y": 342.1
+        },
+        {
+          "id": "cv-pub:D2",
+          "y": 275.67
+        },
+        {
+          "id": "cv-pub:DS1",
+          "y": 74.89
+        },
+        {
+          "id": "cv-pub:P1",
+          "y": 478.11
+        },
+        {
+          "id": "cv-pub:P2",
+          "y": 424.63
+        },
+        {
+          "id": "cv-pub:W1",
+          "y": 204.05
+        },
+        {
+          "id": "cv-pub:W2",
+          "y": 149.25
+        }
+      ]
+    },
+    {
+      "file": "/media/cv/page-4.svg",
+      "width": 612.0,
+      "height": 792.0,
+      "lines": [
+        {
+          "x": 53.57,
+          "y": 60.36,
+          "size": 11.96,
+          "length": 242.34,
+          "text": "Academic Leadership & Professional Service"
+        },
+        {
+          "x": 54.0,
+          "y": 83.34,
+          "size": 9.96,
+          "length": 106.41,
+          "text": "Conference Leadership"
+        },
+        {
+          "x": 54.0,
+          "y": 97.86,
+          "size": 9.46,
+          "length": 79.22,
+          "text": "Proceedings Chair"
+        },
+        {
+          "x": 133.22,
+          "y": 97.86,
+          "size": 8.72,
+          "length": 4.45,
+          "text": " ·"
+        },
+        {
+          "x": 137.66,
+          "y": 97.86,
+          "size": 8.72,
+          "length": 64.89,
+          "text": " ACM UIST 2027"
+        },
+        {
+          "x": 202.55,
+          "y": 97.86,
+          "size": 8.72,
+          "length": 95.51,
+          "text": ", Organizing Committee"
+        },
+        {
+          "x": 536.32,
+          "y": 97.86,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2027"
+        },
+        {
+          "x": 53.67,
+          "y": 114.8,
+          "size": 9.46,
+          "length": 228.13,
+          "text": "Associate Chair, Artifacts and Systems Subcommittee"
+        },
+        {
+          "x": 281.8,
+          "y": 114.8,
+          "size": 8.72,
+          "length": 149.87,
+          "text": " · ACM DIS 2027, Program Committee"
+        },
+        {
+          "x": 536.32,
+          "y": 114.8,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2027"
+        },
+        {
+          "x": 54.0,
+          "y": 131.74,
+          "size": 9.46,
+          "length": 197.86,
+          "text": "Program Committee Member, Teenager Show"
+        },
+        {
+          "x": 251.86,
+          "y": 131.74,
+          "size": 8.72,
+          "length": 114.96,
+          "text": " · ACM UbiComp/ISWC 2026"
+        },
+        {
+          "x": 536.04,
+          "y": 131.74,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2026"
+        },
+        {
+          "x": 54.0,
+          "y": 148.67,
+          "size": 9.46,
+          "length": 272.09,
+          "text": "Session Chair, “Directing, Supervising, and Embodying Robots”"
+        },
+        {
+          "x": 326.09,
+          "y": 148.67,
+          "size": 8.72,
+          "length": 4.44,
+          "text": " ·"
+        },
+        {
+          "x": 330.52,
+          "y": 148.67,
+          "size": 8.72,
+          "length": 64.89,
+          "text": " ACM UIST 2026"
+        },
+        {
+          "x": 536.04,
+          "y": 148.67,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2026"
+        },
+        {
+          "x": 53.51,
+          "y": 175.41,
+          "size": 9.96,
+          "length": 109.08,
+          "text": "Workshop Organization"
+        },
+        {
+          "x": 54.0,
+          "y": 189.94,
+          "size": 9.46,
+          "length": 168.46,
+          "text": "Lead Organizer, Generating Sensations"
+        },
+        {
+          "x": 222.46,
+          "y": 189.94,
+          "size": 8.72,
+          "length": 70.73,
+          "text": " · ACM CHI 2027 ["
+        },
+        {
+          "x": 293.2,
+          "y": 189.94,
+          "size": 8.72,
+          "length": 13.53,
+          "text": "W2"
+        },
+        {
+          "x": 306.73,
+          "y": 189.94,
+          "size": 8.72,
+          "length": 47.8,
+          "text": "], upcoming"
+        },
+        {
+          "x": 536.32,
+          "y": 189.94,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2027"
+        },
+        {
+          "x": 54.0,
+          "y": 202.89,
+          "size": 9.46,
+          "length": 404.38,
+          "text": "Initiated the workshop and lead program development, organizer coordination, and outreach."
+        },
+        {
+          "x": 54.0,
+          "y": 219.83,
+          "size": 9.46,
+          "length": 180.31,
+          "text": "Lead Organizer, Haptics Beyond Vibration"
+        },
+        {
+          "x": 234.31,
+          "y": 219.83,
+          "size": 8.72,
+          "length": 74.12,
+          "text": " · ACM UIST 2026 ["
+        },
+        {
+          "x": 308.43,
+          "y": 219.83,
+          "size": 8.72,
+          "length": 13.53,
+          "text": "W1"
+        },
+        {
+          "x": 321.96,
+          "y": 219.83,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 328.93,
+          "y": 219.83,
+          "size": 8.72,
+          "length": 1.94,
+          "text": "|"
+        },
+        {
+          "x": 335.23,
+          "y": 219.83,
+          "size": 8.72,
+          "length": 32.5,
+          "text": "Website"
+        },
+        {
+          "x": 536.04,
+          "y": 219.83,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2026"
+        },
+        {
+          "x": 54.0,
+          "y": 232.78,
+          "size": 9.46,
+          "length": 423.4,
+          "text": "Initiated and chaired a workshop on generative AI for multisensory interaction with 37 participants."
+        },
+        {
+          "x": 54.0,
+          "y": 259.22,
+          "size": 9.96,
+          "length": 137.49,
+          "text": "Peer Reviewing & Recognition"
+        },
+        {
+          "x": 53.73,
+          "y": 273.86,
+          "size": 9.46,
+          "length": 471.14,
+          "text": "46 completed reviews as of December 2026, including 43 conference submissions and 3 journal manuscripts."
+        },
+        {
+          "x": 54.0,
+          "y": 290.8,
+          "size": 9.46,
+          "length": 97.93,
+          "text": "Conference reviewing."
+        },
+        {
+          "x": 156.65,
+          "y": 290.8,
+          "size": 9.46,
+          "length": 376.2,
+          "text": "ACM CHI (2025–2026), UIST (2025–2026), DIS (2026), MobileHCI (2026), HAI (2026), TEI"
+        },
+        {
+          "x": 53.72,
+          "y": 303.75,
+          "size": 9.46,
+          "length": 498.12,
+          "text": "(2027), UbiComp/ISWC Teenager Show (2026); IEEE VR (2027), IEEE Haptics Symposium (2026), IEEE World Haptics"
+        },
+        {
+          "x": 54.0,
+          "y": 316.7,
+          "size": 9.46,
+          "length": 170.44,
+          "text": "Conference (2025); EuroHaptics (2026)."
+        },
+        {
+          "x": 53.76,
+          "y": 333.64,
+          "size": 9.46,
+          "length": 79.91,
+          "text": "Journal reviewing."
+        },
+        {
+          "x": 138.4,
+          "y": 333.64,
+          "size": 9.46,
+          "length": 401.07,
+          "text": "IEEE Transactions on Haptics (2026, 2 reviews) and Frontiers in Virtual Reality (2026, 1 review)."
+        },
+        {
+          "x": 54.0,
+          "y": 350.57,
+          "size": 9.46,
+          "length": 215.95,
+          "text": "Special Recognitions for Outstanding Reviews (6)."
+        },
+        {
+          "x": 274.68,
+          "y": 350.57,
+          "size": 9.46,
+          "length": 267.22,
+          "text": "ACM CHI Papers (2025, 2026) and Late-Breaking Work (2025);"
+        },
+        {
+          "x": 53.67,
+          "y": 363.52,
+          "size": 9.46,
+          "length": 415.34,
+          "text": "ACM UIST Papers (2025, 2026); IEEE World Haptics Conference Long and Regular Papers (2025)."
+        },
+        {
+          "x": 54.0,
+          "y": 380.46,
+          "size": 9.46,
+          "length": 80.7,
+          "text": "Student Volunteer."
+        },
+        {
+          "x": 139.43,
+          "y": 380.46,
+          "size": 9.46,
+          "length": 70.54,
+          "text": "ACM UIST 2023."
+        },
+        {
+          "x": 54.0,
+          "y": 416.83,
+          "size": 11.96,
+          "length": 126.14,
+          "text": "Research Presentations"
+        },
+        {
+          "x": 54.0,
+          "y": 437.09,
+          "size": 9.96,
+          "length": 162.81,
+          "text": "Conference Talks & Demonstrations"
+        },
+        {
+          "x": 53.74,
+          "y": 449.4,
+          "size": 9.46,
+          "length": 50.1,
+          "text": "TherMosaic"
+        },
+        {
+          "x": 516.04,
+          "y": 449.4,
+          "size": 9.46,
+          "length": 41.95,
+          "text": "Nov 2026"
+        },
+        {
+          "x": 53.69,
+          "y": 460.96,
+          "size": 8.72,
+          "length": 206.84,
+          "text": "ACM UIST 2026 · Paper talk and live demonstration ["
+        },
+        {
+          "x": 260.54,
+          "y": 460.96,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C6"
+        },
+        {
+          "x": 271.87,
+          "y": 460.96,
+          "size": 8.72,
+          "length": 2.27,
+          "text": ","
+        },
+        {
+          "x": 274.14,
+          "y": 460.96,
+          "size": 8.72,
+          "length": 13.83,
+          "text": " D2"
+        },
+        {
+          "x": 287.97,
+          "y": 460.96,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 53.76,
+          "y": 477.89,
+          "size": 9.46,
+          "length": 30.66,
+          "text": "JetUnit"
+        },
+        {
+          "x": 518.17,
+          "y": 477.89,
+          "size": 9.46,
+          "length": 40.1,
+          "text": "Oct 2024"
+        },
+        {
+          "x": 53.69,
+          "y": 489.45,
+          "size": 8.72,
+          "length": 206.84,
+          "text": "ACM UIST 2024 · Paper talk and live demonstration ["
+        },
+        {
+          "x": 260.54,
+          "y": 489.45,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C2"
+        },
+        {
+          "x": 271.87,
+          "y": 489.45,
+          "size": 8.72,
+          "length": 2.27,
+          "text": ","
+        },
+        {
+          "x": 274.14,
+          "y": 489.45,
+          "size": 8.72,
+          "length": 13.83,
+          "text": " D1"
+        },
+        {
+          "x": 287.97,
+          "y": 489.45,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 54.0,
+          "y": 516.01,
+          "size": 9.96,
+          "length": 173.83,
+          "text": "Doctoral Symposium & Ph.D. Proposal"
+        },
+        {
+          "x": 53.74,
+          "y": 530.54,
+          "size": 9.46,
+          "length": 421.94,
+          "text": "Toward a Haptic Codec: Composing Perceptual Mechanisms Into a Programmable Haptic Medium"
+        },
+        {
+          "x": 54.0,
+          "y": 543.49,
+          "size": 8.72,
+          "length": 199.04,
+          "text": "ACM UIST 2026 Doctoral Symposium, Detroit, MI ["
+        },
+        {
+          "x": 253.04,
+          "y": 543.49,
+          "size": 8.72,
+          "length": 16.57,
+          "text": "DS1"
+        },
+        {
+          "x": 269.61,
+          "y": 543.49,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 516.04,
+          "y": 543.49,
+          "size": 9.46,
+          "length": 41.95,
+          "text": "Nov 2026"
+        },
+        {
+          "x": 54.0,
+          "y": 556.44,
+          "size": 8.72,
+          "length": 288.88,
+          "text": "Ph.D. Proposal, Department of Computer Science, University of Maryland"
+        },
+        {
+          "x": 517.9,
+          "y": 556.44,
+          "size": 9.46,
+          "length": 40.09,
+          "text": "Oct 2026"
+        },
+        {
+          "x": 54.0,
+          "y": 583.12,
+          "size": 9.96,
+          "length": 173.04,
+          "text": "Co-authored Conference Presentation"
+        },
+        {
+          "x": 54.0,
+          "y": 595.55,
+          "size": 9.46,
+          "length": 226.02,
+          "text": "Tensegrity-Constrained Inflatables: A New Approach"
+        },
+        {
+          "x": 516.92,
+          "y": 595.55,
+          "size": 9.46,
+          "length": 41.08,
+          "text": "Sep 2019"
+        },
+        {
+          "x": 53.69,
+          "y": 607.11,
+          "size": 8.72,
+          "length": 485.91,
+          "text": "ASME SMASIS 2019, SMASIS2019-5785, Session 4-9, Fluidic Actuators 2 · Invited presentation delivered by Jonathan Luntz"
+        },
+        {
+          "x": 54.0,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 114.57,
+          "text": "Zining Zhang · Curriculum Vitae"
+        },
+        {
+          "x": 553.38,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 4.62,
+          "text": "4"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://uist.acm.org/2027/organizers.html",
+          "label": "ACM UIST 2027,",
+          "x": 139.84,
+          "y": 89.15,
+          "w": 62.71,
+          "h": 11.91
+        },
+        {
+          "href": "https://programs.sigchi.org/uist/2026/program/session/278208",
+          "label": "ACM UIST 2026",
+          "x": 332.7,
+          "y": 139.96,
+          "w": 62.71,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:W2",
+          "label": "Go to W2",
+          "x": 293.2,
+          "y": 181.22,
+          "w": 13.53,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:W1",
+          "label": "Go to W1",
+          "x": 308.43,
+          "y": 211.11,
+          "w": 13.53,
+          "h": 11.91
+        },
+        {
+          "href": "https://haptics-beyond-vibration.github.io/",
+          "label": "Website",
+          "x": 335.23,
+          "y": 211.11,
+          "w": 32.5,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:C6",
+          "label": "Go to C6",
+          "x": 260.54,
+          "y": 452.24,
+          "w": 11.33,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:D2",
+          "label": "Go to D2",
+          "x": 276.32,
+          "y": 452.24,
+          "w": 11.65,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:C2",
+          "label": "Go to C2",
+          "x": 260.54,
+          "y": 480.73,
+          "w": 11.33,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:D1",
+          "label": "Go to D1",
+          "x": 276.32,
+          "y": 480.73,
+          "w": 11.65,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:DS1",
+          "label": "Go to DS1",
+          "x": 253.04,
+          "y": 534.77,
+          "w": 16.57,
+          "h": 11.91
+        },
+        {
+          "href": "https://event.asme.org/Events/media/library/resources/smasis/SMASIS-Final-Program.pdf",
+          "label": "Tensegrity-Constrained Inflatables: A New Approach",
+          "x": 54.0,
+          "y": 586.09,
+          "w": 226.01,
+          "h": 12.93
+        }
+      ],
+      "anchors": [
+        {
+          "id": "cv-page.4",
+          "y": 12.54
+        }
+      ]
+    },
+    {
+      "file": "/media/cv/page-5.svg",
+      "width": 612.0,
+      "height": 792.0,
+      "lines": [
+        {
+          "x": 54.0,
+          "y": 60.36,
+          "size": 11.96,
+          "length": 110.37,
+          "text": "Research Mentoring"
+        },
+        {
+          "x": 53.67,
+          "y": 82.84,
+          "size": 9.46,
+          "length": 48.52,
+          "text": "Andrew Hu"
+        },
+        {
+          "x": 102.18,
+          "y": 82.84,
+          "size": 8.72,
+          "length": 99.78,
+          "text": " · Undergraduate student"
+        },
+        {
+          "x": 53.67,
+          "y": 98.28,
+          "size": 9.46,
+          "length": 70.18,
+          "text": "Alexandra Maric"
+        },
+        {
+          "x": 123.85,
+          "y": 98.28,
+          "size": 8.72,
+          "length": 71.61,
+          "text": " · Master’s student"
+        },
+        {
+          "x": 53.67,
+          "y": 125.68,
+          "size": 11.96,
+          "length": 114.11,
+          "text": "Teaching Experience"
+        },
+        {
+          "x": 54.0,
+          "y": 148.65,
+          "size": 9.96,
+          "length": 165.51,
+          "text": "University of Maryland, College Park"
+        },
+        {
+          "x": 53.54,
+          "y": 163.18,
+          "size": 9.46,
+          "length": 254.92,
+          "text": "Web Application Development with JavaScript (CMSC 335)"
+        },
+        {
+          "x": 492.2,
+          "y": 163.18,
+          "size": 9.46,
+          "length": 65.79,
+          "text": "Fall 2024, 2025"
+        },
+        {
+          "x": 53.75,
+          "y": 174.74,
+          "size": 8.72,
+          "length": 201.19,
+          "text": "Teaching Assistant · Instructor: Nelson Padua-Perez"
+        },
+        {
+          "x": 54.0,
+          "y": 190.18,
+          "size": 9.46,
+          "length": 247.51,
+          "text": "Introduction to Human-Computer Interaction (CMSC 434)"
+        },
+        {
+          "x": 478.56,
+          "y": 190.18,
+          "size": 9.46,
+          "length": 79.71,
+          "text": "Spring 2023, 2024"
+        },
+        {
+          "x": 53.75,
+          "y": 201.74,
+          "size": 8.72,
+          "length": 176.76,
+          "text": "Teaching Assistant · Instructor: Huaishu Peng"
+        },
+        {
+          "x": 54.0,
+          "y": 217.18,
+          "size": 9.46,
+          "length": 192.17,
+          "text": "Object-Oriented Programming I (CMSC 131)"
+        },
+        {
+          "x": 518.99,
+          "y": 217.18,
+          "size": 9.46,
+          "length": 39.01,
+          "text": "Fall 2023"
+        },
+        {
+          "x": 53.75,
+          "y": 228.74,
+          "size": 8.72,
+          "length": 284.64,
+          "text": "Teaching Assistant · Instructors: Pedram Sadeghian, Nelson Padua-Perez"
+        },
+        {
+          "x": 54.0,
+          "y": 244.18,
+          "size": 9.46,
+          "length": 176.67,
+          "text": "Introduction to Data Science (CMSC 320)"
+        },
+        {
+          "x": 518.99,
+          "y": 244.18,
+          "size": 9.46,
+          "length": 39.01,
+          "text": "Fall 2022"
+        },
+        {
+          "x": 53.75,
+          "y": 255.73,
+          "size": 8.72,
+          "length": 194.93,
+          "text": "Teaching Assistant · Instructor: Maksym Morawski"
+        },
+        {
+          "x": 54.0,
+          "y": 283.13,
+          "size": 11.96,
+          "length": 142.24,
+          "text": "Selected Media Coverage"
+        },
+        {
+          "x": 54.0,
+          "y": 305.61,
+          "size": 9.46,
+          "length": 103.83,
+          "text": "PCBs Without Soldering"
+        },
+        {
+          "x": 536.04,
+          "y": 305.61,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2025"
+        },
+        {
+          "x": 54.0,
+          "y": 317.16,
+          "size": 8.72,
+          "length": 190.44,
+          "text": "Make: Magazine, Vol. 94, p. 18 · SolderlessPCB ["
+        },
+        {
+          "x": 244.44,
+          "y": 317.16,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C1"
+        },
+        {
+          "x": 255.77,
+          "y": 317.16,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 54.0,
+          "y": 335.1,
+          "size": 9.46,
+          "length": 294.09,
+          "text": "CS Ph.D. Student Zeyu Yan Receives Honorable Mention at CHI 2025"
+        },
+        {
+          "x": 536.04,
+          "y": 335.1,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2025"
+        },
+        {
+          "x": 54.0,
+          "y": 346.65,
+          "size": 8.72,
+          "length": 290.86,
+          "text": "University of Maryland, Department of Computer Science · PCB Renewal ["
+        },
+        {
+          "x": 344.86,
+          "y": 346.65,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C4"
+        },
+        {
+          "x": 356.19,
+          "y": 346.65,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 54.0,
+          "y": 364.59,
+          "size": 9.46,
+          "length": 250.38,
+          "text": "Haptic Hardware Offers Waterfall of Immersive Experience"
+        },
+        {
+          "x": 536.32,
+          "y": 364.59,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2024"
+        },
+        {
+          "x": 54.0,
+          "y": 376.14,
+          "size": 8.72,
+          "length": 63.35,
+          "text": "Maryland Today"
+        },
+        {
+          "x": 117.34,
+          "y": 376.14,
+          "size": 8.72,
+          "length": 64.77,
+          "text": "; republished by"
+        },
+        {
+          "x": 182.11,
+          "y": 376.14,
+          "size": 8.72,
+          "length": 49.61,
+          "text": " Tech Xplore"
+        },
+        {
+          "x": 231.72,
+          "y": 376.14,
+          "size": 8.72,
+          "length": 39.65,
+          "text": " · JetUnit ["
+        },
+        {
+          "x": 271.37,
+          "y": 376.14,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C2"
+        },
+        {
+          "x": 282.7,
+          "y": 376.14,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 54.0,
+          "y": 394.08,
+          "size": 9.46,
+          "length": 183.06,
+          "text": "No Solder! Squeeze Your Parts To The PCB"
+        },
+        {
+          "x": 536.32,
+          "y": 394.08,
+          "size": 9.46,
+          "length": 21.96,
+          "text": "2024"
+        },
+        {
+          "x": 54.0,
+          "y": 405.63,
+          "size": 8.72,
+          "length": 108.12,
+          "text": "Hackaday · SolderlessPCB ["
+        },
+        {
+          "x": 162.12,
+          "y": 405.63,
+          "size": 8.72,
+          "length": 11.33,
+          "text": "C1"
+        },
+        {
+          "x": 173.45,
+          "y": 405.63,
+          "size": 8.72,
+          "length": 2.62,
+          "text": "]"
+        },
+        {
+          "x": 54.0,
+          "y": 433.03,
+          "size": 11.96,
+          "length": 221.02,
+          "text": "Research Methods & Technical Expertise"
+        },
+        {
+          "x": 54.0,
+          "y": 455.62,
+          "size": 9.46,
+          "length": 90.7,
+          "text": "Haptics & Perception"
+        },
+        {
+          "x": 212.4,
+          "y": 455.62,
+          "size": 9.46,
+          "length": 278.58,
+          "text": "Force (water-jet), thermal, skin-stretch, and vibrotactile feedback;"
+        },
+        {
+          "x": 212.4,
+          "y": 468.57,
+          "size": 9.46,
+          "length": 164.4,
+          "text": "perception-informed haptic rendering"
+        },
+        {
+          "x": 54.0,
+          "y": 482.98,
+          "size": 9.46,
+          "length": 98.82,
+          "text": "Experimental Methods"
+        },
+        {
+          "x": 212.4,
+          "y": 482.98,
+          "size": 9.46,
+          "length": 283.21,
+          "text": "Psychophysics, controlled user studies, hardware characterization,"
+        },
+        {
+          "x": 212.4,
+          "y": 495.93,
+          "size": 9.46,
+          "length": 75.01,
+          "text": "statistical analysis"
+        },
+        {
+          "x": 54.0,
+          "y": 510.34,
+          "size": 9.46,
+          "length": 142.75,
+          "text": "Mechanical Design & Fabrication"
+        },
+        {
+          "x": 212.4,
+          "y": 510.34,
+          "size": 9.46,
+          "length": 264.9,
+          "text": "Mechanical design; SolidWorks, Fusion 360, AutoCAD, CATIA"
+        },
+        {
+          "x": 54.0,
+          "y": 527.28,
+          "size": 9.46,
+          "length": 145.54,
+          "text": "Embedded Systems & Electronics"
+        },
+        {
+          "x": 212.4,
+          "y": 527.28,
+          "size": 9.46,
+          "length": 346.7,
+          "text": "Embedded control, PCB design, diagnostic and fault-tolerant control algorithms,"
+        },
+        {
+          "x": 212.4,
+          "y": 540.23,
+          "size": 9.46,
+          "length": 202.98,
+          "text": "hardware-in-the-loop validation, vehicle testing"
+        },
+        {
+          "x": 54.0,
+          "y": 554.75,
+          "size": 9.46,
+          "length": 105.81,
+          "text": "Computational Methods"
+        },
+        {
+          "x": 212.4,
+          "y": 554.75,
+          "size": 9.46,
+          "length": 319.2,
+          "text": "Machine learning, high-performance computing, SQL; Python, C/C++, C#,"
+        },
+        {
+          "x": 212.16,
+          "y": 567.7,
+          "size": 9.46,
+          "length": 251.12,
+          "text": "JavaScript, MATLAB; NumPy, pandas, PyTorch, TensorFlow"
+        },
+        {
+          "x": 54.0,
+          "y": 582.22,
+          "size": 9.46,
+          "length": 83.23,
+          "text": "Interactive Systems"
+        },
+        {
+          "x": 212.11,
+          "y": 582.22,
+          "size": 9.46,
+          "length": 300.73,
+          "text": "VR integration of haptic devices; multimodal and accessible interfaces"
+        },
+        {
+          "x": 54.0,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 114.57,
+          "text": "Zining Zhang · Curriculum Vitae"
+        },
+        {
+          "x": 553.38,
+          "y": 759.6,
+          "size": 7.97,
+          "length": 4.62,
+          "text": "5"
+        }
+      ],
+      "links": [
+        {
+          "href": "https://makezine.com/volume/make-volume-94-fantastic-realms/",
+          "label": "PCBs Without Soldering",
+          "x": 54.0,
+          "y": 296.14,
+          "w": 103.83,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C1",
+          "label": "Go to C1",
+          "x": 244.44,
+          "y": 308.45,
+          "w": 11.33,
+          "h": 11.91
+        },
+        {
+          "href": "https://www.cs.umd.edu/article/2025/05/cs-phd-student-zeyu-yan-receives-honorable-mention-chi-2025",
+          "label": "CS Ph.D. Student Zeyu Yan Receives Honorable Mention at CHI 2025",
+          "x": 54.0,
+          "y": 325.63,
+          "w": 294.09,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C4",
+          "label": "Go to C4",
+          "x": 344.86,
+          "y": 337.94,
+          "w": 11.33,
+          "h": 11.91
+        },
+        {
+          "href": "https://today.umd.edu/haptic-hardware-offers-waterfall-of-immersive-experience",
+          "label": "Haptic Hardware Offers Waterfall of Immersive Experience",
+          "x": 54.0,
+          "y": 355.12,
+          "w": 250.38,
+          "h": 12.93
+        },
+        {
+          "href": "https://today.umd.edu/haptic-hardware-offers-waterfall-of-immersive-experience",
+          "label": "Maryland Today;",
+          "x": 54.0,
+          "y": 367.43,
+          "w": 63.34,
+          "h": 11.91
+        },
+        {
+          "href": "https://techxplore.com/news/2024-11-haptic-hardware-waterfall-immersive-aid.html",
+          "label": "Tech Xplore",
+          "x": 184.29,
+          "y": 367.43,
+          "w": 47.42,
+          "h": 11.91
+        },
+        {
+          "href": "#cv-pub:C2",
+          "label": "Go to C2",
+          "x": 271.37,
+          "y": 367.43,
+          "w": 11.33,
+          "h": 11.91
+        },
+        {
+          "href": "https://hackaday.com/2024/05/11/no-solder-squeeze-your-parts-to-the-pcb/",
+          "label": "No Solder! Squeeze Your Parts To The PCB",
+          "x": 54.0,
+          "y": 384.61,
+          "w": 183.06,
+          "h": 12.93
+        },
+        {
+          "href": "#cv-pub:C1",
+          "label": "Go to C1",
+          "x": 162.12,
+          "y": 396.92,
+          "w": 11.33,
+          "h": 11.91
+        }
+      ],
+      "anchors": [
+        {
+          "id": "cv-page.5",
+          "y": 12.54
+        }
+      ]
+    }
+  ]
+}

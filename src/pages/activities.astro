@@ -1,0 +1,28 @@
+---
+import Page from '../layouts/Page.astro';
+import Entry from '../components/Entry.astro';
+import { sections } from '../data/activities';
+import { publications } from '../data/publications';
+
+const workshops = publications.filter((p) => p.category === 'Workshops');
+---
+<Page page="Activities">
+  <div class="subpage activities">
+    <h1>Activities</h1>
+    {sections.map((section) => (
+      <section>
+        <div class="section-head"><h2>{section.title}</h2></div>
+        {section.description && <p class="role">{section.description}</p>}
+        {section.workshops ? (
+          workshops.map((p) => <Entry p={p} workshop />)
+        ) : (
+          <dl class="lines">
+            {section.entries.map(([label, detail]) => (
+              <div><dt>{label}</dt><dd>{detail}</dd></div>
+            ))}
+          </dl>
+        )}
+      </section>
+    ))}
+  </div>
+</Page>

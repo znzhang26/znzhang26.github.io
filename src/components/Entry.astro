@@ -1,0 +1,81 @@
+---
+import type { ComponentProps } from 'astro/types';
+import { bibtex, type Publication } from '../data/publications';
+import Media from './Media.astro';
+import Icon from './Icon.astro';
+interface Props {
+  p: Publication;
+  selected?: boolean;
+  workshop?: boolean;
+}
+const { p, selected = false, workshop = false } = Astro.props;
+const Heading = workshop || !selected ? 'h3' : 'p';
+const citation = selected || workshop ? '' : bibtex(p);
+const resourceIcons: Record<string, ComponentProps<typeof Icon>['name']> = {
+  Paper: 'paper', Video: 'video', Code: 'code', DOI: 'doi',
+  Website: 'globe', Proposal: 'paper', Patent: 'paper',
+};
+const [venue, detail] = p.venue.split(' · ');
+const conference = !p.journal && p.category !== 'Patents';
+const venueName = conference ? venue.replace(/ Workshop$/, '') : venue;
+const venueDetail = workshop ? 'Lead Organizer' : [
+  p.category === 'Workshops' && 'Workshop', detail
+].filter(Boolean).join(' · ');
+const links = { ...p.links, ...(!workshop && p.doi ? { DOI: 'https://doi.org/' + p.doi } : {}) };
+---
+<article id={p.id} data-category={p.category} class:list={['entry',{selected,workshop,patent:!p.media}]}>
+  {p.media&&<Media p={p} priority={p.selected===1||p.selected===2}/>}
+  <div class="info">
+    <div class="venue">
+      <span class:list={{ badge: conference }}>{venueName}</span>
+      {venueDetail && <span class="venue-detail">{venueDetail}</span>}
+    </div>
+    {selected&&<h3 class="short">{p.short}</h3>}
+    <Heading class="paper-title">{p.title}</Heading>
+    {workshop?<p class="authors">{p.dateLabel}</p>:<p class="authors">{p.authors.map((raw,i)=>{
+      const name=raw.replace(/[*†]/g,'');
+      return <><span class="author">{name==='Zining Zhang'?<strong>{name}</strong>:name}{raw!==name&&<sup>{raw.slice(-1)}</sup>}{i !== p.authors.length - 1?',':''}</span>{i !== p.authors.length - 1?' ':''}</>
+    })}</p>}
+    {p.note&&<p class="note">{p.note}</p>}
+    {p.award && (
+      <p class:list={['award', { 'award-highlight': p.awardHighlight }]}>
+        <Icon name="award" size={17}/>{p.award}
+      </p>
+    )}
+    <div class="resources">
+      {Object.entries(links).map(([label, url]) => (
+        <a href={url} target="_blank" rel="noopener" aria-label={label + ' for ' + p.title}>
+          <Icon name={resourceIcons[label] ?? 'globe'} size={16}/>{label}
+        </a>
+      ))}
+      {citation && (
+        <button hidden class="bib" aria-controls={'bib-' + p.id} aria-expanded="false">
+          <Icon name="quotes" size={16}/>BibTeX
+        </button>
+      )}
+    </div>
+    {citation&&<div class="citation" hidden id={'bib-'+p.id}>
+      <pre>{citation}</pre><button class="copy">Copy BibTeX</button><span role="status"></span>
+    </div>}
+  </div>
+</article>
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>('button.bib')) {
+    button.hidden = false;
+    const box = document.getElementById(button.getAttribute('aria-controls')!)!;
+    const status = box.querySelector('[role=status]')!;
+    button.onclick = () => {
+      box.hidden = !box.hidden;
+      button.setAttribute('aria-expanded', String(!box.hidden));
+      status.textContent = '';
+    };
+    box.querySelector('button')!.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(box.querySelector('pre')!.textContent || '');
+        status.textContent = 'Copied.';
+      } catch {
+        status.textContent = 'Copy unavailable. Select the text above to copy it.';
+      }
+    };
+  }
+</script>

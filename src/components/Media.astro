@@ -1,0 +1,73 @@
+---
+import type { Publication } from '../data/publications';
+import Icon from './Icon.astro';
+interface Props {
+  p: Publication;
+  priority?: boolean;
+}
+const { p, priority = false } = Astro.props;
+const photos =
+  p.media === 'thermosaic'
+    ? ['thermosaic', 'display']
+    : p.media === 'codec'
+      ? ['display', 'jetunit']
+      : [p.media];
+---
+<div class:list={['media',p.media,{'duo':photos.length===2}]}>
+  <div class="poster" role="img" aria-label={p.alt}>
+    {photos.map(photo=><img alt="" src={'/media/'+photo+'.webp'} loading={priority?'eager':'lazy'} decoding="async"/>)}
+  </div>
+  {p.preview&&<>
+    <video muted playsinline preload="none" aria-label={p.alt} src={p.preview}></video>
+    <button class="preview" aria-label="Play silent preview"><Icon name="play"/><Icon name="pause"/></button>
+    <span class="sr" role="status"></span>
+  </>}
+</div>
+<script>
+  const noMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll<HTMLButtonElement>('.preview').forEach((button) => {
+    const frame = button.parentElement!;
+    const film = frame.querySelector('video')!;
+    let over = false;
+    const stop = () => {
+      film.pause();
+      frame.classList.remove('playing');
+      button.setAttribute('aria-label', 'Play silent preview');
+    };
+    async function play() {
+      if (film.ended || !film.currentTime) film.currentTime = 0;
+      film.muted = true;
+      try {
+        await film.play();
+        if (film.paused) return;
+        frame.classList.add('playing');
+        button.setAttribute('aria-label', 'Pause preview');
+      } catch (e) {
+        if ((e as Error).name !== 'AbortError')
+          frame.querySelector('[role=status]')!.textContent = 'Preview unavailable.';
+      }
+    }
+    frame.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'mouse' && !noMotion.matches && film.paused) {
+        over = true;
+        play();
+      }
+    });
+    frame.addEventListener('pointerleave', () => {
+      if (over) {
+        stop();
+        film.currentTime = 0;
+        over = false;
+      }
+    });
+    button.onclick = () => {
+      over = false;
+      film.paused ? play() : stop();
+    };
+    film.onended = stop;
+    noMotion.addEventListener('change', stop);
+    new IntersectionObserver((entries) => {
+      if (!entries[0].isIntersecting) stop();
+    }).observe(frame);
+  });
+</script>

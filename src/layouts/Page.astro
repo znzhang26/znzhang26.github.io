@@ -1,0 +1,116 @@
+---
+import { profile } from '../data/profile';
+import Icon from '../components/Icon.astro';
+import '../styles/base.css';
+import '../styles/content.css';
+interface Props {
+  page: 'Home' | 'Publications' | 'Activities' | 'CV';
+}
+const { page } = Astro.props;
+const home = page === 'Home';
+const links = [
+  ['About', '/#about'],
+  ['Research', '/#research'],
+  ['Publications', '/publications/'],
+  ['Activities', '/activities/'],
+  ['CV', profile.cv],
+];
+const date = new Date(profile.updated + 'T12:00Z');
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <link rel="icon" type="image/png" href="/favicon-dino.png"/>
+    <link rel="preload" href="/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin/>
+    <link rel="preload" href="/fonts/josefin-sans.woff2" as="font" type="font/woff2" crossorigin/>
+    <link rel="preload" href="/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin/>
+    <meta name="description" content="Zining Zhang is a Ph.D. candidate in Computer Science at the University of Maryland studying haptic interfaces and human perception."/>
+    <title>{home ? 'Zining Zhang · Haptics and Human–Computer Interaction' : page+' · Zining Zhang'}</title>
+    <script is:inline>
+      (() => {
+        const root=document.documentElement;
+        let preference;
+        try { preference=localStorage.getItem('zz-theme'); } catch {}
+        root.dataset.theme=preference==='light'||preference==='dark' ? preference : matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+        root.classList.add('js');
+      })();
+    </script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="mast">
+      <div class="wrap bar">
+        {!home && <a href="/" class="brand">{profile.name}</a>}
+        <nav id="navigation" aria-label="Main">
+          {links.map(([label,url])=><a href={url} data-label={label} aria-current={(home ? label==='About' : page===label)?'page':undefined}>{label}</a>)}
+        </nav>
+        {home && <button id="motion" class="round" aria-label="Pause animation" hidden>
+          <Icon name="pause" size={17}/><Icon name="play" size={17}/>
+        </button>}
+        <button id="theme" class="round" aria-label="Toggle color theme"><Icon name="moon" size={20}/><Icon name="sun" size={20}/></button>
+        <button id="toggle" class="round" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><Icon name="menu" size={23}/><Icon name="close" size={23}/></button>
+      </div>
+    </header>
+    <main class="wrap" id="main" tabindex="-1"><slot/></main>
+    <footer class="wrap footer">
+      <span>© {date.getUTCFullYear()} {profile.name}</span>
+      <a href="#top" class="to-top">Back to top <span aria-hidden="true">↑</span></a>
+      <span>Last updated <time datetime={profile.updated}>{date.toLocaleDateString('en-US',{month:'long',year:'numeric',timeZone:'UTC'})}</time></span>
+    </footer>
+    <script>
+  const root = document.documentElement;
+  const theme = document.querySelector<HTMLButtonElement>('#theme')!;
+  function labelTheme() {
+    theme.setAttribute(
+      'aria-label',
+      root.dataset.theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode',
+    );
+  }
+  labelTheme();
+  theme.addEventListener('click', () => {
+    root.dataset.theme = root.dataset.theme === 'light' ? 'dark' : 'light';
+    try {
+      localStorage.setItem('zz-theme', root.dataset.theme);
+    } catch {}
+    labelTheme();
+  });
+  const toggle = document.querySelector<HTMLButtonElement>('#toggle')!;
+  const nav = document.querySelector<HTMLElement>('#navigation')!;
+  function menu(open: boolean, restore = false) {
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+    nav.classList.toggle('open', open);
+    if (open) nav.querySelector('a')?.focus();
+    else if (restore) toggle.focus({ preventScroll: true });
+  }
+  toggle.onclick = () => menu(!nav.classList.contains('open'), true);
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && nav.classList.contains('open')) menu(false, true);
+  });
+  document.addEventListener('click', (e) => {
+    const target = e.target as Element;
+    if (nav.classList.contains('open') && !toggle.contains(target))
+      menu(false, !!target.closest('nav a'));
+  });
+  document.addEventListener('focusin', (e) => {
+    if (nav.classList.contains('open') && !(e.target as Element).closest('.mast')) menu(false);
+  });
+  matchMedia('(max-width:720px)').onchange = () => menu(false);
+  const section = document.querySelector('#research');
+  if (section) {
+    const about = nav.querySelector('[data-label="About"]')!;
+    const research = nav.querySelector('[data-label="Research"]')!;
+    const mark = () => {
+      const showResearch = section.getBoundingClientRect().top <= 110;
+      (showResearch ? about : research).removeAttribute('aria-current');
+      (showResearch ? research : about).setAttribute('aria-current', 'location');
+    };
+    mark();
+    window.addEventListener('scroll', mark, { passive: true });
+    window.addEventListener('resize', mark);
+  }
+</script>
+  </body>
+</html>

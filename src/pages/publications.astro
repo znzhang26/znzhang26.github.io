@@ -1,0 +1,57 @@
+---
+import Page from '../layouts/Page.astro';
+import { publications, categories } from '../data/publications';
+import Entry from '../components/Entry.astro';
+const years = [...new Set(publications.map((p) => p.year))].sort((a, b) => b - a);
+---
+<Page page="Publications">
+  <div class="subpage publications-page">
+    <h1>Publications</h1>
+    <div class="filters" role="group" aria-label="Filter publications">
+      {categories.map((category) => (
+        <button data-filter={category} aria-pressed="false">{category}</button>
+      ))}
+      <button id="clear-filter" hidden>Clear filter</button>
+    </div>
+    <p class="sr" id="count" role="status"></p>
+    {years.map(year=><section class="year" aria-labelledby={'y'+year}>
+      <h2 id={'y'+year}>{year}</h2>
+      <div>{publications.filter(p=>p.year===year).map(p=><Entry p={p}/>)}</div>
+    </section>)}
+  </div>
+</Page>
+<script>
+  const filters = document.querySelectorAll<HTMLButtonElement>('[data-filter]');
+  const clear = document.querySelector<HTMLButtonElement>('#clear-filter')!;
+  const status = document.querySelector('#count')!;
+
+  function applyFilter(category?: string) {
+    let count = 0;
+    clear.hidden = !category;
+    filters.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.filter === category));
+    });
+    for (const year of document.querySelectorAll<HTMLElement>('.year')) {
+      let shown = 0;
+      for (const row of year.querySelectorAll<HTMLElement>('[data-category]')) {
+        row.hidden = !!category && category !== row.dataset.category;
+        if (!row.hidden) shown++;
+      }
+      count += shown;
+      year.hidden = shown === 0;
+    }
+    status.classList.toggle('sr', !!count);
+    status.textContent = count ? count + ' results' : 'No records in this category yet.';
+    if (location.hash) history.replaceState(null, '', location.pathname);
+  }
+
+  filters.forEach((button) => {
+    button.onclick = () => applyFilter(
+      button.getAttribute('aria-pressed') === 'true' ? undefined : button.dataset.filter
+    );
+  });
+  clear.onclick = () => {
+    document.querySelector<HTMLButtonElement>('[data-filter][aria-pressed="true"]')?.focus();
+    applyFilter();
+  };
+</script>
