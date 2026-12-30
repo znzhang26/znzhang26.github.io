@@ -189,7 +189,7 @@
     transform: rotate(403deg);
   }
 }
-/* V3 — Page and section headings echo the name typography. */
+/* Page and section headings echo the name typography. */
 #news-title,
 #research-title,
 #service-title,
@@ -912,7 +912,7 @@
 }
 
 
-/* V3 — Name and professional identity alignment */
+/* Name and professional identity alignment */
 .bio .name-lockup {
   display: inline-grid;
   grid-template-columns: minmax(0, 1fr);
