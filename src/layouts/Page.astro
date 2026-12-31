@@ -10,7 +10,6 @@ const { page } = Astro.props;
 const home = page === 'Home';
 const links = [
   ['About', '/#about'],
-  ['Research', '/#research'],
   ['Publications', '/publications/'],
   ['Activities', '/activities/'],
   ['CV', profile.cv],
@@ -98,19 +97,6 @@ const date = new Date(profile.updated + 'T12:00Z');
     if (nav.classList.contains('open') && !(e.target as Element).closest('.mast')) menu(false);
   });
   matchMedia('(max-width:720px)').onchange = () => menu(false);
-  const section = document.querySelector('#research');
-  if (section) {
-    const about = nav.querySelector('[data-label="About"]')!;
-    const research = nav.querySelector('[data-label="Research"]')!;
-    const mark = () => {
-      const showResearch = section.getBoundingClientRect().top <= 110;
-      (showResearch ? about : research).removeAttribute('aria-current');
-      (showResearch ? research : about).setAttribute('aria-current', 'location');
-    };
-    mark();
-    window.addEventListener('scroll', mark, { passive: true });
-    window.addEventListener('resize', mark);
-  }
 </script>
   </body>
 </html>
