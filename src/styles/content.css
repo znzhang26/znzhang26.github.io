@@ -51,19 +51,6 @@
   gap: 11px;
   min-height: 38px;
 }
-.contacts .cv {
-  font-weight: 600;
-  justify-content: center;
-  background: var(--cv);
-  color: var(--title);
-  border-radius: 6px;
-  padding: 5px 20px;
-  gap: 7px;
-  transition: background 0.2s;
-}
-.contacts .cv:hover {
-  background: var(--decor);
-}
 .portrait {
   position: relative;
   width: min(76%, 296px);
@@ -659,9 +646,6 @@
   .contacts a {
     gap: 7px;
   }
-  .contacts .cv {
-    padding: 5px 14px;
-  }
   .year {
     display: block;
   }
@@ -793,9 +777,6 @@
     display: grid;
     grid-template-columns: 1fr auto;
     gap: 6px 14px;
-  }
-  .contacts .cv {
-    width: 86px;
   }
   .section-head a {
     font-size: 12px;
